@@ -4,7 +4,7 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      number: "02",
+      number: "01",
       title: "GeoVista",
       category: "React Context API",
       description:
@@ -16,7 +16,7 @@ const Projects = () => {
     },
     {
       id: 2,
-      number: "01",
+      number: "02",
       title: "ShopORA",
       category: "Full Stack E-commerce",
       description:
@@ -31,7 +31,7 @@ const Projects = () => {
         "JWT",
       ],
       github: "https://github.com/Bidhansamanta/FULL-STACK-E-COMMERCE",
-      live: "#",
+      // live: "#",
       image: "/commarce.png",
     },
   ];
